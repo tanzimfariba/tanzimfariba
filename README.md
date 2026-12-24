@@ -79,7 +79,7 @@
   <img src="https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white"/>
 </p>
 
-### Embedded & IoT (Learning)
+### Embedded & IoT
 <p align="center">
   <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white"/>
   &emsp;
