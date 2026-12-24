@@ -2,7 +2,7 @@
 
 <p align="center">
   <!-- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=59F797&center=true&vCenter=true&width=450&lines=CS Student;Continuous+Learner;Frontend+Focused" /> -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&&size=20&duration=3000&center=true&vCenter=true&pause=1000&width=435&lines=CS+Student;Frontend+Focused;Continuous+Learner;Always+Exploring" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&&size=20&duration=3000&center=true&vCenter=true&pause=1000&width=435&lines=CS+Student;Web+Development+And+ML+Focused;Robotics+Enthusiast;Continuous+Learner;Always+Exploring" alt="Typing SVG" /></a>
 </p>
 
  --- 
