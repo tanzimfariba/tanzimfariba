@@ -9,7 +9,7 @@
 
 ## 🎯 About Me
 -  Undergraduate Student in **Computer Science & Engineering** at United International University 
--  Focused on **Frontend Development**
+-  Focused on **Web Development & Machine Learning**
 -  Enthusiastic about **AI**, **Embedded Systems** and **Robotics**
 -  Always eager to learn new technologies
 <!--- ⚛️ Building Apps with **React & Next.js**
@@ -30,8 +30,8 @@
   &emsp;
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
   &emsp;
-  <!-- <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
-  &emsp; -->
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+  <!-- &emsp; 
  <!-- <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white"/>
 </p> -->
 
